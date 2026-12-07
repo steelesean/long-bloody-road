@@ -185,6 +185,8 @@ section h2 { margin-top: 0; font-size: 1.35rem; }
   text-align: center;
 }
 
+.trailer { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin: 1.5rem 0 0.5rem; border-radius: 12px; background: var(--panel); }
+
 .placeholder.wide { aspect-ratio: 16 / 9; }
 
 .placeholder.tall { aspect-ratio: 9 / 16; margin: 0; }
