@@ -230,3 +230,15 @@ a:hover > .art, a:focus-visible > .art { opacity: 0.88; }
 .raids + p { margin-top: 1.25rem; }
 
 .follow { margin-top: 0.9rem; }
+
+.facts { display: grid; grid-template-columns: 9rem 1fr; gap: 0.5rem 1rem; margin: 0; }
+
+.facts dt { color: var(--brass); font-weight: 600; }
+
+.facts dd { margin: 0; }
+
+@media (max-width: 520px) { .facts { grid-template-columns: 1fr; gap: 0; } .facts dd { margin-bottom: 0.75rem; } }
+
+.faq h3 { margin-top: 1.25rem; }
+
+.shots .art { margin: 0; aspect-ratio: 1 / 1; }

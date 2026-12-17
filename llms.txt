@@ -1,0 +1,28 @@
+# Long Bloody Road
+
+> Real-time WW2 squad tactics for iPhone and iPad (iOS 15 or later). Single-player, and it plays offline. You lead a handful of named men through real battles, one campaign at a time, and bring them home.
+
+- For fans of Company of Heroes and Close Combat.
+- The same named men carry through a campaign. Lose one, and he stays lost.
+- A German commander plans every battle differently. The debrief shows you his plan.
+- A mission takes about 15 to 25 minutes, and you can pause at any time.
+- Plays with no connection and no account. Saves stay on the device. Buying missions needs the App Store.
+- The first two Normandy missions are free. Hill 192 and Operation Cobra are £1.99 together. Africa's Dust is £3.99.
+- No ads. No subscriptions. No timers. No loot. Not pay-to-win: you buy missions, never power.
+- Not on Android.
+
+## Campaigns
+
+- [Normandy, 1944](https://longbloodyroad.com/): four missions in the hedgerows: Hedgerows near Carentan, Bloody Gulch, Hill 192 and Operation Cobra. Out now.
+- [Africa's Dust](https://longbloodyroad.com/africas-dust): the first SAS raids, North Africa 1941 to 1942: Tamet, Bagush, the coast road and Sidi Haneish. Out now.
+- [What's next](https://longbloodyroad.com/roadmap): the campaigns planned after that.
+
+## Get the game
+
+- [App Store](https://apps.apple.com/app/id6830581386): Long Bloody Road for iPhone and iPad.
+
+## Optional
+
+- [Press](https://longbloodyroad.com/press): fact sheet, art, trailer and contact.
+- [Support](https://longbloodyroad.com/support): restoring purchases, saved games, refunds.
+- [Privacy](https://longbloodyroad.com/privacy): no accounts, no sign-in, no adverts.
